@@ -3,6 +3,8 @@
 **SOC Operative · Scripting Necromancer · Code Breaker (y arreglador)**  
 🌐 [GitHub](https://github.com/athomo001) | [Linkedin](https://www.linkedin.com/in/david-espinozap/)
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/athomo001)
+
 ---
 
 ### 🧠 ¿Quién Chucha soy?
